@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Your Name</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <img class="avatar" src="./images/kirky69.jpg" alt="Your Name photo">
+      <h1 class="full-name">De Leon, Kirk Tyrone G.</h1>
+      <p class="role">Student</p>
+
+      <ul class="info-list">
+        <li><strong>Age:</strong> 23</li>
+        <li><strong>Location:</strong> Camia St. Perez, Meycauayan City, Bulacan</li>
+        <li><strong>School:</strong> Datamex College of Saint Adeline</li>
+      </ul>
+
+      <div class="social">
+        <a href="#" aria-label="GitHub" class="social-btn">GitHub</a>
+        <a href="#" aria-label="Instagram" class="social-btn">Instagram</a>
+        <a href="#" aria-label="Instagram" class="social-btn">Facebook</a>
+      </div>
+
+      <a class="download" href="#" download>Download Resume</a>
+    </aside>
+
+    <main class="main">
+      <section class="intro card">
+        <h2>Hi, I'm <span class="accent">Kirk Tyrone G. De Leon</span></h2>
+        <p>
+          I'm a Associate Computer Technology student from bulacan whho enjoys programming, graphic designing, and creating games. I'm excited about learning new technologies and turning creative ideas innto useful digital projects.
+        </p>
+      </section>
+      
+
+      <section class="timeline card">
+        <h2>Timeline</h2>
+
+        <article class="event">
+          <div class="event-year">2003</div>
+          <div class="event-body">
+            <h3>Early life</h3>
+            <p> Early Life, Family, and Formative Experiences I grew up in a simple and supportive family where I learned the importance of respect, responsibility, and perseverance. My family played an important role in shaping my character and encouraging me to pursue my goals. During my early years, my experiences in school, friendships, family activities, and church helped me become more disciplined and confident. These experiences taught me to value hard work, kindness, faith, and continuous learning, which continue to guide me as I grow and work toward my future goals.</p>
+          </div>
+        </article>
+
+        <article class="event">
+          <div class="event-year">2025</div>
+          <div class="event-body">
+             <h3>College Education</h3>
+            <p>I studied Associate Computer Technology, where I developed my knowledge and skills in programming, web development, database management, and software development. During my studies, I worked on various academic projects involving C++, C#, HTML/CSS, SQL, and system development. One of my notable projects was developing system prototypes and game concepts, which helped me improve my problem-solving, programming, and teamwork skills. I also gained practical experience through my OJT, where I was able to apply what I learned in school to a real-world work environment.</p>
+          </div>
+        </article>
+
+        <article class="event">
+          <div class="event-year">Current</div>
+          <div class="event-body">
+            <h3>Work And OJT</h3>
+            <p>I gained practical experience through my OJT at Datamex Saint Adeline in Meycauayan City, where I handled various IT-related tasks. I also have freelance experience in advertising and signage design, creating visual materials for clients. My standout projects include website development, database systems, programming projects, and game development concepts, which helped me improve my technical, creative, and problem-solving skills.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="skills card">
+        <h2>Skills</h2>
+        <div class="skill-chips">
+          <span class="chip">HTML</span>
+          <span class="chip">Product Knowledge</span>
+          <span class="chip">Adaptability</span>
+          <span class="chip">Editing</span>
+          <span class="chip">Billiards</span>
+        </div>
+      </section>
+
+      <section class="projects card">
+        <h2>Selected Projects</h2>
+        <ul class="project-list">
+          <li>
+            <strong>Project Title</strong> — This project is a web-based system designed to provide a simple, user-friendly, and organized digital experience. My role involved designing the interface, developing the website using HTML and CSS, and improving the overall layout and functionality. I also worked on testing and refining the project to ensure that it was easy to use.
+          </li>
+          <li>
+            <strong>Another Project</strong> — A user-friendly web project designed to organize information and improve the overall digital experience, resulting in a cleaner interface, better usability, and stronger web development skills.
+
+          </li>
+          <li>
+            <strong>Photography </strong> — Captured sports action shots and edited them.
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" class="card contact">
+        <h2>Contact</h2>
+        <p>Want to collaborate or just say hi? Email me at <a href="mailto:your.email@example.com">kirktyronedeleon@gmail.com</a></p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Replace with your form handler');">
+          <input type="text" placeholder="Your name" required>
+          <input type="email" placeholder="Your email" required>
+          <textarea placeholder="Message" rows="4" required></textarea>
+          <button class="btn-send" type="submit">Send Message</button>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <small>© <span id="year2"></span> Kirk Tyrone De Leon — Built with ambition.</small>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
